@@ -1,2 +1,4 @@
 block pushes desativada
 block pushes ativada
+ok configuração de email de commit realizada e funcionando com email noreplay do git
+com opção block pushes ativada ok
